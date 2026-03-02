@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)http://127.0.0.1:5500/resturant%20site/clothing%20site/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinkLuxe Fashion</title>
+    <link rel="stylesheet" href="./PinkLuxe Fashion_files/style.css">
+</head>
+<body>
+<header class="navbar">
+    <h1 class="logo"> Luxe Wear</h1>
+    <nav>
+        <ul class="nav-links"> 
+        <li><a href="http://127.0.0.1:5500/resturant%20site/clothing%20site/index.html#">Home</a></li>
+        <li><a href="http://127.0.0.1:5500/resturant%20site/clothing%20site/index.html#">Shop</a></li>
+        <li><a href="http://127.0.0.1:5500/resturant%20site/clothing%20site/index.html#">About</a></li>
+        <li><a href="http://127.0.0.1:5500/resturant%20site/clothing%20site/index.html#">Contact us</a></li>
+        </ul>
+    </nav>
+</header>
+<section class="hero"> 
+<div class="hero-text"> 
+<h2>Luxury in Every Stitch</h2>
+<br>
+<p>Soft. Classy. Pink perfection</p>
+<br>
+<button>Shop Now</button>
+</div>
+</section>
+
+<section class="product" id="women">
+<h2 class="section-title"> Women</h2>
+<div class="product-grid">
+    <div class="product-card"> 
+    <img src="./PinkLuxe Fashion_files/04032609HotPink_2_5418463f-6397-47a4-8e8a-5e3946edcb36_1024x1024.jpg">
+<h3>Luxury Pink Dress</h3>
+<p> #28000</p>
+<button> Add to Cart</button>
+</div>
+
+<div class="product-card">
+   <img src="./PinkLuxe Fashion_files/4401df27e51e0cf62d31ac03432c3d4f.jpg">
+   <h3>Elegant Crop Top</h3>
+   <p>#28000</p>  
+   <button>Add to Cart</button> 
+</div>
+<div class="product" id="men">
+    <h2 class="section-title">Men</h2>
+    <div class="product-grid"> 
+<div class="product-card"> 
+    <img src="./PinkLuxe Fashion_files/OIP.AdaIFY9fs4dTnuXaZTMyhQAAAA">
+    <h3>Classic Mens's Shirt</h3>
+    <p>#22000</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="./PinkLuxe Fashion_files/OIP.DgJgGxe8--_EIzo0UC2kjQHaHa">
+    <h3>Luxury Jacket</h3>
+    <p>#35000</p>
+    <button>Add to Cart</button>
+</div>
+
+<section class="product" id="accesories">
+    <h2 class="section-title">Accessories</h2>
+    <div class="product-grid">
+        <div class="product-card"> 
+            <img src="./PinkLuxe Fashion_files/OIP.4XfMAGq2j40Prc6__m1i5wHaHa">
+            <h3>Pink Hand bag</h3>
+            <p> #18000</p>
+            <button>Add to Cart</button>
+        </div>
+
+    <div class="product-card">
+        <img src="./PinkLuxe Fashion_files/OIP.8blBLFiCM3jCtCX--IdBRgHaHa">
+        <h3>Luxury Heel</h3>
+        <p>#20000</p>
+        <button>Add to Cart</button>
+    </div>
+ </div>
+</section>
+
+<footer>
+    <p> @ 2026 PinkLuxe Fashion. Design with elegance</p>
+
+</footer>
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</div></div></div></section></body></html>

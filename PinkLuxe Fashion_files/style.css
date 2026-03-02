@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background: #e25656;
+    color: #0c0c0c;
+    padding-top: 30px;
+}
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 30px 60px;
+    background: #ca0637e5;
+}
+.logo{
+    font-family: 'poppins' sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    color: #dad1d4;
+    
+}  
+.nav-link{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 25px;
+}
+.nav-link li{
+    margin-right: 20px;
+    display: inline-block;
+}
+.nav-link a{
+    text-decoration: none;
+    color: #0a0a0a;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+.nav-link a:hover{
+    color: #e91e63;
+}
+.hero{
+    height: 75vh;
+    background:linear-gradient(
+        rgba(255,230,240,0.7),
+        rgba(255,230,240,0.7)
+    ),
+    url("https://img.freepik.com/free-vector/hand-drawn-fashion-shop-pattern-background_23-2150849915.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+}
+.hero-line{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.hero-text h2{
+  margin-bottom: 10px;
+    font-family:'Playfair Display'serif;
+    font-size: 48px;
+    font-weight: 600;
+      margin-bottom: 10px;
+}
+.hero-text p{
+    margin: 10px 0 20px;
+    font-weight: 600;
+    color:#555;
+     margin-bottom: 25px;
+}
+.hero-text button{
+    padding: 12px 30px;
+border:none;
+ background: #e75480;
+ color:#fff;
+ font-size: 14px;
+ border-radius: 30px;
+ cursor: pointer;
+  margin-bottom: 5px;
+}
+.products{
+    padding: 70px 8%;
+}
+.section-title{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.product-grid{
+    display: grid;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content: center;
+}
+.product-card{
+flex: 0 0 calc(33.333%-20px);
+box-sizing: border-box;
+    background:#fff;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+.product-card img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.product-card h3{
+    margin: 15px 0 5px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.product-card p{
+    color:#e75480;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.product-card button{
+    background: transparent;
+    border: 1px solid #e75480;
+    color: #e75480;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+}
+.product-card button:hover{
+    background: #e75480;
+    color: #fff;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    font-size: 13px;
+    color: #777;
+}
+@media (max-width:768px) {
+    .hero-text h2{
+        font-size: 34px;
+    }
+    nav a{
+        margin-left: 15px;
+    }
+}
